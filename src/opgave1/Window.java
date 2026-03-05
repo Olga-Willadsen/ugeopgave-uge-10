@@ -1,4 +1,4 @@
-package opgave_1;
+package opgave1;
 
 public class Window {
 
@@ -9,7 +9,7 @@ public class Window {
 
 
     //KONSTRUKTØR
-    Window(int widthCm, int heightCm){
+    public Window(int widthCm, int heightCm){
         this.widthCm=widthCm;
         this.heightCm=heightCm;
     }

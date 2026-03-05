@@ -1,4 +1,4 @@
-package opgave_1;
+package opgave1;
 
 public class Lamp {
 
@@ -6,10 +6,11 @@ public class Lamp {
 
     private int watt;
     private boolean isOn;
+    private IO io= new IO();
 
     //KONSTRUKTØR
 
-    Lamp(int watt, boolean isOn){
+    public Lamp (int watt, boolean isOn){
         this.watt=watt;
         this.isOn=false;
     }
@@ -17,8 +18,10 @@ public class Lamp {
     // METODER
 
     public void turnOn(){
+        isOn=true;
     }
     public void turnOff(){
+        isOn=false;
     }
 
     public int getWatt() {
@@ -29,11 +32,15 @@ public class Lamp {
         this.watt = watt;
     }
 
+    public void printLamp(){
+        io.sendMessage("Lamp{" + "watt=" + watt +'}');
+    }
+
     @Override
     public String toString() {
         return "Lamp{" +
                 "watt=" + watt +
-                ", isOn=" + isOn +
+               // ", isOn=" + isOn +
                 '}';
     }
 
